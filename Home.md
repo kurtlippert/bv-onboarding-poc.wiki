@@ -11,3 +11,7 @@ Welcome to the bv-onboarding-poc wiki!
 5. Then run the tool (`npm-windows-upgrade`). Select your version
 6. Use `nvm list available` to check for node versions available for download (for more info, check [NVM-Windows](https://github.com/coreybutler/nvm-windows))
 7. The most useful command I've found for checking npm versions is `npm show npm@* version`
+
+### Helpful 'Getting Started' Guides
+
+[React, Webpack, and TypeScript](https://www.typescriptlang.org/docs/handbook/react-&-webpack.html)
