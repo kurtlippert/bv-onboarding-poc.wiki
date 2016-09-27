@@ -18,4 +18,4 @@ Welcome to the bv-onboarding-poc wiki!
 
 ### Other Resources
 
-[Concerning Rollup](https://code.lengstorf.com/learn-rollup-js/)
+[Learning Rollup](https://code.lengstorf.com/learn-rollup-js/)
