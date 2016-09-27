@@ -15,3 +15,7 @@ Welcome to the bv-onboarding-poc wiki!
 ### Helpful 'Getting Started' Guides
 
 [React, Webpack, and TypeScript](https://www.typescriptlang.org/docs/handbook/react-&-webpack.html)
+
+### Other Resources
+
+[Concerning Rollup](https://code.lengstorf.com/learn-rollup-js/)
