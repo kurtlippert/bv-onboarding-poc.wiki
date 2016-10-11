@@ -9,16 +9,16 @@ Welcome to the bv-onboarding-poc wiki!
 3. Then install the windows updater for NPM (`npm install -g npm-windows-upgrade`)
 4. Then run the tool (`npm-windows-upgrade`). Select your version (NOTE: need to run shell as admin)
 
-**To Update Node  
+**To Update Node**  
 
 1. `nvm list` to see installed and used node versions
 2. `nvm list available` (check highest version in 'CURRENT')
 3. `nvm install latest` to install latest
 4. `nvm use 6.7.0` (to use 6.7.0 for example)
 
-**To Update NPM  
+**To Update NPM**  
 
-1. `npm -v' to see installed version
+1. `npm -v` to see installed version
 2. `npm show npm@* version` scroll down to find latest version
 3. `npm-windows-upgrade` Select your version
 
