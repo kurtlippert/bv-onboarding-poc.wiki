@@ -5,12 +5,22 @@ Welcome to the bv-onboarding-poc wiki!
 **To Install Node & NPM on Windows**  
 
 1. Install [NVM-Windows](https://github.com/coreybutler/nvm-windows)
-2. Follow the instructions on that page for installation and so forth
-3. NPM will also be installed but you will have to create a new environment variable for it (the install path is generally ../AppData/Roaming/nvm/<version-#>)
-4. Then install the windows updater for NPM (`npm install -g npm-windows-upgrade`)
-5. Then run the tool (`npm-windows-upgrade`). Select your version
-6. Use `nvm list available` to check for node versions available for download (for more info, check [NVM-Windows](https://github.com/coreybutler/nvm-windows))
-7. The most useful command I've found for checking npm versions is `npm show npm@* version`
+2. Add NVM_HOME (..\AppData\Roaming\nvm) and NVM_SYMLINK (C:\Program Files\nodejs) to System Variables
+3. Then install the windows updater for NPM (`npm install -g npm-windows-upgrade`)
+4. Then run the tool (`npm-windows-upgrade`). Select your version (NOTE: need to run shell as admin)
+
+**To Update Node  
+
+1. `nvm list` to see installed and used node versions
+2. `nvm list available` (check highest version in 'CURRENT')
+3. `nvm install latest` to install latest
+4. `nvm use 6.7.0` (to use 6.7.0 for example)
+
+**To Update NPM  
+
+1. `npm -v' to see installed version
+2. `npm show npm@* version` scroll down to find latest version
+3. `npm-windows-upgrade` Select your version
 
 ### Helpful 'Getting Started' Guides
 
