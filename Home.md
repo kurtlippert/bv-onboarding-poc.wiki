@@ -24,7 +24,7 @@ The symlink variable allows you to run different versions of node without having
 2. `npm show npm@* version` scroll down to find latest version
 3. `npm-windows-upgrade` Select your version
 
-**Git Push From Init  
+**Git Push From Init**  
 
 1. Initialize empty git repo
 2. Setup repo on GitHub
