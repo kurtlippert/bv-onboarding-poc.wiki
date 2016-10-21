@@ -16,6 +16,7 @@ The symlink variable allows you to run different versions of node without having
 2. `nvm list available` (check highest version in 'CURRENT')
 3. `nvm install latest` to install latest
 4. `nvm use 6.7.0` (to use 6.7.0 for example)
+5. Reinstall npm-windows-upgrade (it gets removed once you update node)
 
 **To Update NPM**  
 
